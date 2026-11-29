@@ -1,0 +1,11 @@
+komoditas,varietas,bulan_puncak,amplitudo,basis_kg,koef_hujan,harga_dasar
+Cabai,Cabai Rawit-A,3,0.55,14,-1.0,40000
+Cabai,Cabai Merah-B,4,0.5,16,-1.0,35000
+Tomat,Tomat-C,5,0.4,12,-0.8,7000
+Tomat,Tomat-D,10,0.45,10,-0.8,7000
+Jagung,Jagung Hibrida-E,11,0.6,25,0.5,4000
+Jagung,Jagung Manis-F,2,0.35,18,0.5,4500
+Terung,Terung-G,6,0.3,9,-0.5,7000
+Kacang Panjang,KP-H,8,0.4,8,0.5,9000
+Mentimun,Timun-I,7,0.35,9,0.3,6000
+Bawang Merah,BM-J,6,0.5,11,-0.7,25000
